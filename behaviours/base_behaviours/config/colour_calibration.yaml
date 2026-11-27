@@ -11,113 +11,68 @@
 #   allowed_offsets: [30, 100, 15]
 
 thymio-01:
-  sensor: 1 
-  option_centers: [99, 603, 826]
-  allowed_offsets: [15, 35, 10]
+  sensor: 1
+  option_centers: [54, 382, 524]
+  allowed_offsets: [15, 50, 28]
 
 thymio-03:
-  sensor: 0 
-  option_centers: [30, 332, 567]
-  allowed_offsets: [15, 20, 20]
-
-thymio-04:
-  sensor: 1 
-  option_centers: [61, 442, 602]
-  allowed_offsets: [15, 20, 10]
-
-thymio-06:
-  sensor: 1 
-  option_centers: [56, 441, 805]
-  allowed_offsets: [20, 170, 10]
-
-thymio-07:
-  sensor: 0 
-  option_centers: [42, 319, 537]
-  allowed_offsets: [15, 65, 10]
-  
-thymio-08:
-  sensor: 1 
-  option_centers: [104, 614, 787]
-  allowed_offsets: [15, 25, 10]
+  sensor: 1
+  option_centers: [18, 176, 289]
+  allowed_offsets: [15, 25, 5]
 
 thymio-09:
-  sensor: 0 
-  option_centers: [44, 396, 668]
-  allowed_offsets: [15, 20, 15]
+  sensor: 0
+  option_centers: [24, 218, 356]
+  allowed_offsets: [15, 25, 25]
 
 thymio-10:
-  sensor: 0 
-  option_centers: [130, 620, 920]
-  allowed_offsets: [15, 75, 15]
-
+  sensor: 0
+  option_centers: [66, 417, 557]
+  allowed_offsets: [20, 45, 48]
 
 thymio-11:
-  sensor: 1 
-  option_centers: [81, 506, 696]
-  allowed_offsets: [15, 15, 26]
-
-
-
-thymio-12:
-  sensor: 1 
-  option_centers: [98, 603, 779]
-  allowed_offsets: [15, 53, 20]
-
-thymio-13:
-  sensor: 1
-  option_centers: [49, 494, 843]
-  allowed_offsets: [15, 15, 43]
-
-
-thymio-14:
-  sensor: 0 
-  option_centers: [53, 346, 504]
-  allowed_offsets: [15, 20, 15]
-
-
-thymio-16:
-  sensor: 0 
-  option_centers: [104, 592, 867]
-  allowed_offsets: [15, 45, 45]
-
-thymio-17:
-  sensor: 1 
-  option_centers: [88, 549, 742]
-  allowed_offsets: [15, 30, 32]
-
+  sensor: 0
+  option_centers: [102, 627, 855]
+  allowed_offsets: [20, 60, 69]
 
 thymio-18:
-  sensor: 1 
-  option_centers: [95, 606, 830]
-  allowed_offsets: [15, 38, 26]
-
-
-thymio-19:
-  sensor: 0 
-  option_centers: [57, 404, 634]
-  allowed_offsets: [15, 25, 33]
-
-thymio-21:
-  sensor: 1 
-  option_centers: [86, 511, 670]
-  allowed_offsets: [15, 38, 25]
-
-thymio-23:
-  sensor: 1 
-  option_centers: [45, 405, 656]
-  allowed_offsets: [15, 27, 18]
-
+  sensor: 0
+  option_centers: [54, 382, 505]
+  allowed_offsets: [15, 55, 39]
 
 thymio-24:
-  sensor: 1 
-  option_centers: [75, 532, 747]
-  allowed_offsets: [25, 35, 25]
-
+  sensor: 1
+  option_centers: [37, 278, 400]
+  allowed_offsets: [20, 55, 26]
 
 thymio-25:
-  sensor: 1 
-  option_centers: [55, 448, 741]
-  allowed_offsets: [15, 25, 20]
+  sensor: 0
+  option_centers: [21, 216, 388]
+  allowed_offsets: [15, 25, 21]
 
+thymio-07:
+  sensor: 1
+  option_centers: [18, 179, 348]
+  allowed_offsets: [15, 25, 23]
+
+thymio-14:
+  sensor: 0
+  option_centers: [26, 185, 250]
+  allowed_offsets: [15, 20, 16]
+
+thymio-17:
+  sensor: 1
+  option_centers: [47, 307, 460]
+  allowed_offsets: [15, 65, 44]
+
+thymio-21:
+  sensor: 1
+  option_centers: [46, 323, 453]
+  allowed_offsets: [15, 30, 31]
+
+thymio-08:
+  sensor: 1
+  option_centers: [61, 384, 498]
+  allowed_offsets: [15, 40, 33]
 
 
