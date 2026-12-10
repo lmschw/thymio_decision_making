@@ -53,8 +53,8 @@ thymio-25:
 
 thymio-07:
   sensor: 1
-  option_centers: [18, 179, 348]
-  allowed_offsets: [15, 25, 23]
+  option_centers: [18, 180, 320]
+  allowed_offsets: [15, 25, 17]
 
 
 thymio-14:
