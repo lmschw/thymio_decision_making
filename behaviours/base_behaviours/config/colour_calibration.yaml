@@ -69,9 +69,9 @@ thymio-17:
   allowed_offsets: [15, 35, 31]
 
 thymio-21:
-  sensor: 1
-  option_centers: [46, 323, 453]
-  allowed_offsets: [15, 30, 31]
+  sensor: 0
+  option_centers: [38, 388, 688]
+  allowed_offsets: [15, 50, 38]
 
 thymio-08:
   sensor: 1
