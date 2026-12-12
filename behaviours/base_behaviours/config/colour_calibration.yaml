@@ -1,24 +1,38 @@
-# # Uses the LEFT sensor. "sensor" can be left out: 0 (left) is the default.
-# thymio-06:
-#   sensor: 0
-#   option_centers: [56, 409, 890]    # black, grey, white
-#   allowed_offsets: [20, 90, 10]
-
-# # Uses the RIGHT sensor
-# thymio-07:
-#   sensor: 1
-#   option_centers: [210, 690, 1010]  # black, grey, white (right sensor's own readings)
-#   allowed_offsets: [30, 100, 15]
+# Ground-sensor calibration per robot (hostname).
+# option_centers / allowed_offsets order: [black, grey, white]
+# White = any reading >= white_centre - white_offset.
+# Recalibrated 2026-11-27, updated 2026-12-08/10/12.
+# thymio-21 grey is PROVISIONAL (no same-session grey run yet).
 
 thymio-01:
   sensor: 1
-  option_centers: [54, 382, 524]
-  allowed_offsets: [15, 50, 28]
+  option_centers: [54, 382, 544]
+  allowed_offsets: [15, 50, 38]
 
 thymio-03:
   sensor: 1
-  option_centers: [18, 176, 289]
-  allowed_offsets: [15, 25, 5]
+  option_centers: [18, 176, 326]
+  allowed_offsets: [15, 25, 32]
+
+thymio-04:  # OLD values - not recalibrated yet
+  sensor: 1
+  option_centers: [61, 442, 602]
+  allowed_offsets: [15, 20, 10]
+
+thymio-06:  # OLD values - not recalibrated yet
+  sensor: 1
+  option_centers: [56, 441, 805]
+  allowed_offsets: [20, 170, 10]
+
+thymio-07:
+  sensor: 1
+  option_centers: [18, 180, 327]
+  allowed_offsets: [15, 25, 24]
+
+thymio-08:
+  sensor: 1
+  option_centers: [61, 379, 498]
+  allowed_offsets: [15, 47, 33]
 
 thymio-09:
   sensor: 0
@@ -27,64 +41,65 @@ thymio-09:
 
 thymio-10:
   sensor: 0
-  option_centers: [66, 417, 557]
-  allowed_offsets: [20, 45, 48]
+  option_centers: [66, 417, 558]
+  allowed_offsets: [20, 45, 44]
 
 thymio-11:
   sensor: 0
-  option_centers: [102, 627, 855]
-  allowed_offsets: [20, 60, 69]
+  option_centers: [102, 627, 899]
+  allowed_offsets: [20, 60, 83]
 
-thymio-18:
-  sensor: 0
-  option_centers: [54, 382, 505]
-  allowed_offsets: [15, 55, 39]
-
-thymio-24:
+thymio-12:  # OLD values - not recalibrated yet
   sensor: 1
-  option_centers: [37, 278, 400]
-  allowed_offsets: [20, 55, 26]
+  option_centers: [98, 603, 779]
+  allowed_offsets: [15, 53, 20]
 
-
-thymio-25:
+thymio-13:  # OLD values - not recalibrated yet
   sensor: 1
-  option_centers: [36, 259, 381]
-  allowed_offsets: [15, 35, 28]
-
-thymio-07:
-  sensor: 1
-  option_centers: [18, 180, 320]
-  allowed_offsets: [15, 25, 17]
-
+  option_centers: [49, 494, 843]
+  allowed_offsets: [15, 15, 43]
 
 thymio-14:
   sensor: 0
   option_centers: [24, 187, 250]
   allowed_offsets: [15, 29, 16]
 
+thymio-16:  # OLD values - not recalibrated yet
+  sensor: 0
+  option_centers: [104, 592, 867]
+  allowed_offsets: [15, 45, 45]
 
 thymio-17:
   sensor: 1
-  option_centers: [49, 341, 455]
-  allowed_offsets: [15, 35, 31]
+  option_centers: [49, 302, 455]
+  allowed_offsets: [15, 60, 31]
+
+thymio-18:
+  sensor: 0
+  option_centers: [54, 380, 523]
+  allowed_offsets: [15, 57, 46]
+
+thymio-19:  # OLD values - not recalibrated yet
+  sensor: 0
+  option_centers: [57, 404, 634]
+  allowed_offsets: [15, 25, 33]
 
 thymio-21:
   sensor: 0
-  option_centers: [38, 388, 688]
-  allowed_offsets: [15, 50, 38]
+  option_centers: [17, 280, 324]
+  allowed_offsets: [15, 12, 18]
 
-thymio-08:
+thymio-23:  # OLD values - not recalibrated yet
   sensor: 1
-  option_centers: [61, 384, 498]
-  allowed_offsets: [15, 40, 33]
+  option_centers: [45, 405, 656]
+  allowed_offsets: [15, 27, 18]
 
+thymio-24:
+  sensor: 1
+  option_centers: [37, 278, 419]
+  allowed_offsets: [20, 55, 37]
 
-
-
-
-
-
-
-
-
-
+thymio-25:
+  sensor: 1
+  option_centers: [36, 259, 381]
+  allowed_offsets: [15, 35, 28]
