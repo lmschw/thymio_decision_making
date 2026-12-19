@@ -64,10 +64,10 @@ thymio-14:
   option_centers: [24, 187, 250]
   allowed_offsets: [15, 29, 16]
 
-thymio-16:  # OLD values - not recalibrated yet
+thymio-16:
   sensor: 0
-  option_centers: [104, 592, 867]
-  allowed_offsets: [15, 45, 45]
+  option_centers: [19, 204, 401]
+  allowed_offsets: [15, 25, 17]
 
 thymio-17:
   sensor: 1
